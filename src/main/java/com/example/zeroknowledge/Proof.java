@@ -41,20 +41,21 @@ public final class Proof {
         BALLS.add(new Ball(Color.GREEN));
         BALLS.add(new Ball(Color.GRAY));
 
-        final Person me = new Person();
-        final ColorBlindPerson you = new ColorBlindPerson();
+        final Prover prover = new Prover();
+        final Verifier verifier = new Verifier();
 
         for (int i = 0; i < ITERATIONS; i++) {
             // you pick a random ball
-            final Ball rBall = you.pickBall(BALLS);
+            final Ball rBall = verifier.pickBall(BALLS);
             // make sure they still don't know about the ball
-            if (!you.getBallColor(rBall).equals(Color.GRAY)) {
+            //色盲以为所有的球都是灰色的
+            if (!verifier.getBallColor(rBall).equals(Color.GRAY)) {
                 throw new Exception("not zero knowledge");
             }
 
             // show me the ball and see if I am right
             // we both need to know if it was switched
-            if (me.wasSwitched(rBall) == you.wasSwitched(rBall)) {
+            if (prover.wasSwitched(rBall) == verifier.wasSwitched(rBall)) {
                 prob = prob * 1 / BALLS.size();
 
                 System.out.println(
@@ -66,3 +67,5 @@ public final class Proof {
         }
     }
 }
+
+

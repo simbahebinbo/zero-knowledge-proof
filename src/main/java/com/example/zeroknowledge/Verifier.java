@@ -7,9 +7,9 @@ import java.util.Random;
 import java.util.Set;
 
 /**
- * A Person that cannot see Color.
+ * A Prover that cannot see Color.
  */
-public final class ColorBlindPerson implements IPerson {
+public final class Verifier implements IPerson {
     /**
      * Used for randomness.
      */
@@ -33,6 +33,7 @@ public final class ColorBlindPerson implements IPerson {
         lastSeenBall = currentBall;
         List<Ball> ballList = new ArrayList<>(balls);
         currentBall = ballList.get(random.nextInt(ballList.size()));
+
         return currentBall;
     }
 

@@ -3,11 +3,11 @@ package com.example.zeroknowledge;
 import java.awt.Color;
 
 /**
- * A Person that can see Color.
+ * A Prover that can see Color.
  */
-public final class Person implements IPerson {
+public final class Prover implements IPerson {
     /**
-     * The last Ball seen by the Person.
+     * The last Ball seen by the Prover.
      */
     private Ball lastSeenBall;
 
@@ -24,3 +24,4 @@ public final class Person implements IPerson {
         return res;
     }
 }
+

@@ -26,8 +26,11 @@ I am implementing the proof in [the Zero-knowledge proof Wikipedia page](https:/
 一个简单的办法如下：
 
 * A把两个球给B，B每只手拿一个球
+
 * A转过身背对B
+
 * B抛一枚硬币，如果正面朝上，则保持不动，否则交换左右手的球
+
 * A转过身，B问A是否交换过球
 
 如果A回答错误，则B不相信；否则，重复100次实验，如果A都回答正确，则B相信这两个球是不同颜色的
