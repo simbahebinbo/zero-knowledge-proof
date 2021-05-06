@@ -31,7 +31,7 @@ public final class ColorBlindPerson implements IPerson {
      */
     public Ball pickBall(final Set<Ball> balls) {
         lastSeenBall = currentBall;
-        List<Ball> ballList = new ArrayList(balls);
+        List<Ball> ballList = new ArrayList<>(balls);
         currentBall = ballList.get(random.nextInt(ballList.size()));
         return currentBall;
     }
@@ -47,3 +47,4 @@ public final class ColorBlindPerson implements IPerson {
         return !currentBall.equals(lastSeenBall);
     }
 }
+

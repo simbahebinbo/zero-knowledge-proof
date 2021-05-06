@@ -54,7 +54,7 @@ public final class Ball implements Comparable {
         final int hash = 7;
         final int multiplier = 37;
 
-       return multiplier * hash + Objects.hashCode(this.id);
+        return multiplier * hash + Objects.hashCode(this.id);
     }
 
     @Override
@@ -63,3 +63,4 @@ public final class Ball implements Comparable {
         return getColor().getRGB() - otherBall.getColor().getRGB();
     }
 }
+
